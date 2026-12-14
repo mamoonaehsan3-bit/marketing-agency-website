@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital marketing agency: social media management, SEO, ads and web design for small businesses.">
+  <title>GrowthMark | Digital Marketing Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="container nav">
+      <a href="#" class="logo">Growth<span>Mark</span></a>
+      <ul class="links" id="links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="btn btn-small">Free audit</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">🚀 Digital marketing for small businesses</span>
+        <h1>More customers.<br>Less guesswork.</h1>
+        <p>We plan, create and run your social media, ads and SEO so you can focus on running your business.</p>
+        <div class="actions">
+          <a href="#contact" class="btn">Get a free audit</a>
+          <a href="#services" class="btn btn-ghost">Our services</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="muted">Example campaign dashboard</p>
+        <div class="metric"><span>Reach</span><strong>+248%</strong></div>
+        <div class="chart">
+          <i style="--h:30%"></i><i style="--h:45%"></i><i style="--h:40%"></i><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:90%"></i>
+        </div>
+        <div class="mini-stats">
+          <div><strong>3.2x</strong><span>ROAS</span></div>
+          <div><strong>12k</strong><span>Followers</span></div>
+          <div><strong>1.4k</strong><span>Leads</span></div>
+        </div>
+        <p class="note">Illustrative figures</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow">What we do</p>
+      <h2>Services that grow your brand</h2>
+      <div class="services">
+        <article class="service"><div class="icon">📱</div><h3>Social media management</h3><p>Content calendar, post design, captions and community replies on Instagram, Facebook and TikTok.</p></article>
+        <article class="service"><div class="icon">🎯</div><h3>Paid ads</h3><p>Meta and Google ad campaigns with clear targeting, testing and weekly reports.</p></article>
+        <article class="service"><div class="icon">🔍</div><h3>SEO</h3><p>Keyword research, on-page fixes and local SEO so customers find you on Google.</p></article>
+        <article class="service"><div class="icon">💻</div><h3>Web design</h3><p>Fast, mobile-friendly websites and landing pages built to convert visitors.</p></article>
+        <article class="service"><div class="icon">🎨</div><h3>Branding &amp; design</h3><p>Logos, brand colours and Canva templates that keep your look consistent.</p></article>
+        <article class="service"><div class="icon">✍️</div><h3>Content writing</h3><p>Blog posts, product descriptions and email newsletters in your brand voice.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results / counters -->
+  <section class="section dark" id="results">
+    <div class="container">
+      <p class="eyebrow">Our goals for every client</p>
+      <h2>What we focus on</h2>
+      <div class="counters">
+        <div><strong data-to="30">0</strong><span>days to see first results</span></div>
+        <div><strong data-to="24">0</strong><span>hour reply time</span></div>
+        <div><strong data-to="4">0</strong><span>reports per month</span></div>
+        <div><strong data-to="100">0</strong><span>% transparent pricing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <p class="eyebrow">Pricing</p>
+      <h2>Simple monthly plans</h2>
+      <div class="toggle">
+        <span>Monthly</span>
+        <button class="switch" id="billing" role="switch" aria-checked="false" aria-label="Yearly billing"><i></i></button>
+        <span>Yearly <em>save 20%</em></span>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Starter</h3>
+          <p class="price"><span data-monthly="15000">15,000</span><small> PKR/mo</small></p>
+          <ul><li>12 social posts / month</li><li>1 platform</li><li>Monthly report</li></ul>
+          <a href="#contact" class="btn btn-ghost" data-plan="Starter">Choose Starter</a>
+        </div>
+        <div class="plan featured">
+          <span class="tag">Most popular</span>
+          <h3>Growth</h3>
+          <p class="price"><span data-monthly="35000">35,000</span><small> PKR/mo</small></p>
+          <ul><li>20 posts + 4 reels / month</li><li>2 platforms</li><li>Meta ads management</li><li>Weekly report</li></ul>
+          <a href="#contact" class="btn" data-plan="Growth">Choose Growth</a>
+        </div>
+        <div class="plan">
+          <h3>Pro</h3>
+          <p class="price"><span data-monthly="65000">65,000</span><small> PKR/mo</small></p>
+          <ul><li>Everything in Growth</li><li>SEO + Google Ads</li><li>Landing page design</li><li>Dedicated manager</li></ul>
+          <a href="#contact" class="btn btn-ghost" data-plan="Pro">Choose Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials (placeholders — replace with real client reviews) -->
+  <section class="section soft">
+    <div class="container">
+      <p class="eyebrow">Testimonials</p>
+      <h2>What clients say</h2>
+      <div class="slider" id="slider">
+        <blockquote class="slide active">"Replace this with a real review from your first client. Short and specific works best."<cite>— Client name, Business</cite></blockquote>
+        <blockquote class="slide">"Add a second real review here once you have it, ideally mentioning a result."<cite>— Client name, Business</cite></blockquote>
+        <blockquote class="slide">"A third real client review goes here."<cite>— Client name, Business</cite></blockquote>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions? Answers.</h2>
+      <details><summary>How soon will I see results?</summary><p>Social media and ads usually show early results within 30 days. SEO takes longer, often 3–6 months.</p></details>
+      <details><summary>Do I need to sign a long contract?</summary><p>No. All plans are month-to-month and you can cancel any time.</p></details>
+      <details><summary>Do you work with businesses outside Pakistan?</summary><p>Yes, we work with clients worldwide, fully online.</p></details>
+      <details><summary>What do you need from me to start?</summary><p>Access to your social accounts, your logo and a short call about your goals.</p></details>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section dark" id="contact">
+    <div class="container contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Get your free marketing audit</h2>
+        <p class="muted-light">Tell us about your business and we'll send you 5 quick wins within 48 hours.</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email address" required>
+        <select name="plan" id="planSelect">
+          <option value="">Interested in…</option><option>Starter</option><option>Growth</option><option>Pro</option><option>Not sure yet</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Your business &amp; goals"></textarea>
+        <button class="btn" type="submit">Send request</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container">© <span id="year"></span> GrowthMark · Website by Mamoona Ehsan</div></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
